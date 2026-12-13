@@ -89,6 +89,7 @@ public class step_def_CreateAccount{
 	@Then("click on bt create account")
 	public void click_on_bt_create_account() {
 		account.bt_create_account();
+		System.out.println("account created");
 	}
 	
 	
