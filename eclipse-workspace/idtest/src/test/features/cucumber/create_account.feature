@@ -21,4 +21,13 @@ Feature: gerer mes comptes
     Then  click on bt create account
     
     
-    
+    @Connection_user 
+    Scenario: login connection
+      Given open url home page "https://automationexercise.com/"
+      When click on signup_login
+      And input email address "brayekelbehi1233@gmail.com"
+      And input pwd "azerty123@"
+      And Click on login button 
+      Then verify profile name "brayek elebhi"
+       
+      
