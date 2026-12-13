@@ -7,7 +7,7 @@ Feature: gerer mes comptes
     Given open url home page "https://automationexercise.com/"
     When click on signup_login
     When saisir name "brayek elebhi"
-    And input email address "brayekelbehikkkkkkk@gmail.com"
+    And input email address "brayekelbehi1233@gmail.com"
     And click on bt "signup"
     And select bt radio "Mr"
     And input pwd "azerty123@"
@@ -18,6 +18,7 @@ Feature: gerer mes comptes
     And choose country "Canada"
     And input state "otawa" and city "ontorio"
     And input zipcode "1425" and mobile number "12345678"
-    Then click on bt create account
+    Then  click on bt create account
+    
     
     
